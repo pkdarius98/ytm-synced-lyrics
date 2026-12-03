@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YTM Synced Lyrics</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <div class="popup">
+    <header class="popup-header">
+      <div class="logo-dot"></div>
+      <div>
+        <h1>YTM Synced Lyrics</h1>
+        <p>Đồng bộ lời bài hát trên YouTube Music</p>
+      </div>
+    </header>
+
+    <div class="setting-row">
+      <span>Bật extension</span>
+      <input type="checkbox" id="opt-enabled" />
+    </div>
+
+    <div class="setting-row">
+      <span>Tự động cuộn theo nhạc</span>
+      <input type="checkbox" id="opt-auto-scroll" />
+    </div>
+
+    <div class="setting-col">
+      <div class="setting-label">
+        <span>Cỡ chữ lời bài hát</span>
+        <span id="font-size-val">18px</span>
+      </div>
+      <input type="range" id="opt-font-size" min="14" max="28" step="1" value="18" />
+    </div>
+
+    <div class="actions">
+      <button type="button" id="btn-clear-cache">Xoá bộ nhớ đệm lời bài hát</button>
+      <div id="status-msg" class="status-msg"></div>
+    </div>
+  </div>
+  <script src="popup.js"></script>
+</body>
+</html>

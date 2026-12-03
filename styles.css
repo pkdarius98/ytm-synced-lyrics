@@ -1,0 +1,308 @@
+#ytm-sl-native-container {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  color: #ffffff;
+  font-family: 'YouTube Sans', 'Roboto', Arial, sans-serif;
+  --ytm-sl-font-size: 18px;
+}
+
+.ytm-sl-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 10px 0;
+  margin: 6px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.ytm-sl-toolbar-left,
+.ytm-sl-toolbar-right {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.ytm-sl-badge {
+  flex-shrink: 0;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  text-transform: uppercase;
+  padding: 3px 8px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.1);
+  color: rgba(255, 255, 255, 0.72);
+}
+
+.ytm-sl-badge.is-synced {
+  background: rgba(255, 78, 69, 0.2);
+  color: #ff6b63;
+}
+
+.ytm-sl-offset {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 999px;
+  padding: 2px 4px;
+}
+
+.ytm-sl-offset-val {
+  border: none;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.85);
+  font-size: 11px;
+  font-variant-numeric: tabular-nums;
+  padding: 0 4px;
+  cursor: pointer;
+}
+
+.ytm-sl-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 26px;
+  height: 26px;
+  border: none;
+  border-radius: 50%;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.75);
+  font-size: 14px;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.ytm-sl-icon-btn:hover,
+.ytm-sl-icon-btn.is-active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.ytm-sl-pill-btn {
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  border-radius: 999px;
+  padding: 4px 10px;
+  background: transparent;
+  color: rgba(255, 255, 255, 0.78);
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.ytm-sl-pill-btn:hover,
+.ytm-sl-pill-btn.is-active {
+  background: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.ytm-sl-lines {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  padding: 12px 0 48px;
+}
+
+.ytm-sl-line {
+  display: block;
+  width: 100%;
+  text-align: left;
+  border: none;
+  background: transparent;
+  padding: 6px 8px;
+  margin-left: -8px;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: var(--ytm-sl-font-size, 18px);
+  font-weight: 600;
+  line-height: 1.45;
+  color: rgba(255, 255, 255, 0.48);
+  cursor: pointer;
+  transform-origin: left center;
+  transition: color 0.22s ease, transform 0.22s ease, background-color 0.15s ease;
+}
+
+.ytm-sl-line:hover {
+  background: rgba(255, 255, 255, 0.06);
+  color: rgba(255, 255, 255, 0.88);
+}
+
+.ytm-sl-line.is-past {
+  color: rgba(255, 255, 255, 0.34);
+}
+
+.ytm-sl-line.is-active {
+  color: #ffffff;
+  transform: scale(1.03);
+  text-shadow: 0 0 18px rgba(255, 255, 255, 0.22);
+}
+
+.ytm-sl-line.is-interlude {
+  font-size: 14px;
+  letter-spacing: 3px;
+  opacity: 0.7;
+}
+
+.ytm-sl-status {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 12px;
+  padding: 36px 12px;
+  color: rgba(255, 255, 255, 0.72);
+  font-size: 14px;
+}
+
+.ytm-sl-status-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.ytm-sl-spinner {
+  width: 22px;
+  height: 22px;
+  border: 2.5px solid rgba(255, 255, 255, 0.2);
+  border-top-color: #ff4e45;
+  border-radius: 50%;
+  animation: ytm-sl-spin 0.8s linear infinite;
+}
+
+@keyframes ytm-sl-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ytm-sl-btn,
+.ytm-sl-btn-primary {
+  border: none;
+  border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ytm-sl-btn {
+  background: rgba(255, 255, 255, 0.12);
+  color: #ffffff;
+}
+
+.ytm-sl-btn-primary {
+  background: #ff4e45;
+  color: #ffffff;
+}
+
+.ytm-sl-resume-btn {
+  position: sticky;
+  bottom: 16px;
+  align-self: center;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(8px);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  padding: 7px 16px;
+  background: rgba(24, 24, 28, 0.94);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.45);
+  transition: opacity 0.18s ease, transform 0.18s ease;
+}
+
+.ytm-sl-resume-btn.is-visible {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.ytm-sl-search-wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 8px 0 24px;
+}
+
+.ytm-sl-search-form {
+  display: flex;
+  gap: 8px;
+}
+
+.ytm-sl-search-input {
+  flex: 1;
+  min-width: 0;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.08);
+  color: #ffffff;
+  font-size: 13px;
+  outline: none;
+}
+
+.ytm-sl-search-input:focus {
+  border-color: #ff4e45;
+}
+
+.ytm-sl-search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ytm-sl-result-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  text-align: left;
+  padding: 9px 10px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: rgba(255, 255, 255, 0.04);
+  color: #ffffff;
+  cursor: pointer;
+}
+
+.ytm-sl-result-item:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.ytm-sl-result-main {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+}
+
+.ytm-sl-result-title {
+  font-size: 13px;
+  font-weight: 600;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ytm-sl-result-artist {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.62);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.ytm-sl-result-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-shrink: 0;
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+}

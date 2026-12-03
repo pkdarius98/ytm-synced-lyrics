@@ -1,0 +1,108 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  width: 300px;
+  background: #121214;
+  color: #ffffff;
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  font-size: 13px;
+}
+
+.popup {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.popup-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.logo-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background: #ff4e45;
+  flex-shrink: 0;
+}
+
+.popup-header h1 {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.popup-header p {
+  font-size: 11px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.setting-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.setting-col {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.setting-label {
+  display: flex;
+  justify-content: space-between;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  accent-color: #ff4e45;
+  cursor: pointer;
+}
+
+input[type='range'] {
+  width: 100%;
+  accent-color: #ff4e45;
+  cursor: pointer;
+}
+
+.actions {
+  padding-top: 6px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+#btn-clear-cache {
+  width: 100%;
+  padding: 8px 12px;
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.06);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+#btn-clear-cache:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.status-msg {
+  font-size: 11px;
+  color: #7ee787;
+  text-align: center;
+  min-height: 14px;
+}
